@@ -1,0 +1,52 @@
+# =========================
+# Dependencies
+# =========================
+node_modules/
+**/node_modules/
+
+# =========================
+# Logs
+# =========================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# =========================
+# Environment files
+# =========================
+!.env.example
+
+# =========================
+# Build / Dist
+# =========================
+dist/
+build/
+out/
+
+# =========================
+# Coverage
+# =========================
+coverage/
+
+# =========================
+# OS / Editor files
+# =========================
+.DS_Store
+Thumbs.db
+.idea/
+
+# =========================
+# Cache
+# =========================
+.cache/
+.npm/
+.eslintcache
+# =========================
+# Uploads
+# =========================
+uploads/
+**/uploads/
+config.bat
